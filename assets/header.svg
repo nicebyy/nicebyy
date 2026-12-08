@@ -83,39 +83,39 @@
     <!-- Main Title -->
     <text x="0" y="0" class="mono title">kimkkatta // DEV.LOG</text>
     <!-- Subtitle -->
-    <text x="0" y="26" class="sans subtitle">Full-Stack &amp; Backend Engineer</text>
+    <text x="0" y="26" class="sans subtitle">Backend Engineer · Java &amp; Kotlin</text>
   </g>
 
   <!-- Bottom Tech Stack Chips -->
   <g transform="translate(450, 168)">
-    <!-- Chip 1: Spring Boot -->
+    <!-- Chip 1: Java / Kotlin -->
     <g transform="translate(-290, 0)">
-      <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
-      <text x="0" y="4" class="mono chip-text" text-anchor="middle">SPRING BOOT</text>
-    </g>
-
-    <!-- Chip 2: Java / Kotlin -->
-    <g transform="translate(-145, 0)">
       <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
       <text x="0" y="4" class="mono chip-text" text-anchor="middle">JAVA / KOTLIN</text>
     </g>
 
-    <!-- Chip 3: JPA / Hibernate -->
+    <!-- Chip 2: Spring Boot -->
+    <g transform="translate(-145, 0)">
+      <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
+      <text x="0" y="4" class="mono chip-text" text-anchor="middle">SPRING BOOT</text>
+    </g>
+
+    <!-- Chip 3: JPA / QueryDSL -->
     <g transform="translate(0, 0)">
       <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
-      <text x="0" y="4" class="mono chip-text" text-anchor="middle">JPA / REDIS</text>
+      <text x="0" y="4" class="mono chip-text" text-anchor="middle">JPA / QUERYDSL</text>
     </g>
 
-    <!-- Chip 4: TypeScript -->
+    <!-- Chip 4: MySQL / Redis -->
     <g transform="translate(145, 0)">
       <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
-      <text x="0" y="4" class="mono chip-text" text-anchor="middle">TYPESCRIPT</text>
+      <text x="0" y="4" class="mono chip-text" text-anchor="middle">MYSQL / REDIS</text>
     </g>
 
-    <!-- Chip 5: Next.js / Web -->
+    <!-- Chip 5: Docker / CI·CD -->
     <g transform="translate(290, 0)">
       <rect x="-65" y="-14" width="130" height="26" rx="4" class="chip-bg" />
-      <text x="0" y="4" class="mono chip-text" text-anchor="middle">MODERN WEB</text>
+      <text x="0" y="4" class="mono chip-text" text-anchor="middle">DOCKER / CI·CD</text>
     </g>
   </g>
 
